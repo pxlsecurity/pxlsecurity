@@ -27,7 +27,7 @@ What we found and published. Everything is collected on [pxlsec.com/research](ht
 
 - [Kylin: a new phishing kit behind a DHL text in Bulgaria](https://pxlsec.com/blog/kylin-phishing-kit-dhl-bulgaria): one text message traced to a fleet of 52 servers. [Technical appendix](https://pxlsec.com/blog/kylin-phishing-kit-technical-appendix) · [indicators and rules](https://github.com/pxlsecurity/threat-intelligence)
 - [ARTEX at machine speed](https://pxlsec.com/blog/artex-in-the-open): cybercrime, espionage and 1,329 indexed control planes
-- [Inside an iGaming platform](https://pxlsec.com/blog/igaming-platform-security-assessment): 41 security findings and where the money leaks
+- [Inside an iGaming platform](https://pxlsec.com/blog/igaming-platform-security-assessment): 41 security findings and where the money leaks. [22-point checklist](https://pxlsec.com/blog/igaming-platform-security-checklist) for operators and game providers
 - [A penetration test report your enterprise customer will accept](https://pxlsec.com/blog/penetration-test-report-your-customer-will-accept): what a customer's security team checks before accepting a report
 - [Disproving the CVE: when the version banner lies](https://pxlsec.com/blog/disproving-the-cve)
 - [Remediation decay](https://pxlsec.com/blog/remediation-decay): what we found when we retested last year's findings
