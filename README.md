@@ -58,6 +58,7 @@ Free under the MIT licence. Python 3.8 or newer, standard library only, each wit
 | [keycloak-external-check](https://github.com/pxlsecurity/keycloak-external-check) | A read-only outside review of a Keycloak server: redirect addresses, password grant, registration, administration exposure |
 | [socketio-probe](https://github.com/pxlsecurity/socketio-probe) | Shows who can connect to which Socket.IO namespace and what each user receives |
 | [spa-endpoint-map](https://github.com/pxlsecurity/spa-endpoint-map) | Lists the API endpoints hidden in a single-page application's JavaScript, without sending a request to the API |
+| [hybrid-app-audit](https://github.com/pxlsecurity/hybrid-app-audit) | Reviews the settings and web code inside a Cordova, Capacitor or Ionic mobile app from its APK or IPA, without running it |
 | [n1ql-injection](https://github.com/pxlsecurity/n1ql-injection) | Detects and proves N1QL (SQL++) injection in applications that use Couchbase |
 | [k8s-readonly-audit](https://github.com/pxlsecurity/k8s-readonly-audit) | A Kubernetes security review that only reads, and never stores secret values |
 
