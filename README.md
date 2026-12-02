@@ -48,7 +48,20 @@ What we found and published. Everything is collected on [pxlsec.com/research](ht
 | [CVE-2024-0365](https://pxlsec.com/research/fancy-product-designer-sql-injection-cve-2024-0365) | Fancy Product Designer | SQL injection |
 | [CVE-2023-0830](https://pxlsec.com/research/easynas-command-injection-cve-2023-0830) | EasyNAS | OS command injection |
 
-**Data and tools**
+**Open-source tools for penetration testers**
+
+Free under the MIT licence. Python 3.8 or newer, standard library only, each with a practice lab and tests.
+
+| Tool | What it does |
+| --- | --- |
+| [authz-matrix](https://github.com/pxlsecurity/authz-matrix) | Finds broken access control: replays the same requests as several users and shows who received data they should not |
+| [keycloak-external-check](https://github.com/pxlsecurity/keycloak-external-check) | A read-only outside review of a Keycloak server: redirect addresses, password grant, registration, administration exposure |
+| [socketio-probe](https://github.com/pxlsecurity/socketio-probe) | Shows who can connect to which Socket.IO namespace and what each user receives |
+| [spa-endpoint-map](https://github.com/pxlsecurity/spa-endpoint-map) | Lists the API endpoints hidden in a single-page application's JavaScript, without sending a request to the API |
+| [n1ql-injection](https://github.com/pxlsecurity/n1ql-injection) | Detects and proves N1QL (SQL++) injection in applications that use Couchbase |
+| [k8s-readonly-audit](https://github.com/pxlsecurity/k8s-readonly-audit) | A Kubernetes security review that only reads, and never stores secret values |
+
+**Data**
 
 - [threat-intelligence](https://github.com/pxlsecurity/threat-intelligence): indicators, YARA and Suricata rules, fingerprints and hunting queries from our threat research. TLP:CLEAR
 - [Findings research](https://pxlsec.com/findings-report): aggregate data from our own engagements, free and ungated
