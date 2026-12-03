@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/pxlsec.png" width="88" alt="PXLSec"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pxlsec-dark.png"><img src="assets/pxlsec.png" width="88" alt="PXLSec"></picture></p>
 
 <h1 align="center">PXLSec</h1>
 
